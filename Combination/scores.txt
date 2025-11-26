@@ -1,0 +1,8 @@
+[HighScores] {1} This line is ignored
+[Sol Badguy] {100}
+[Saul Goodman] {200}
+[Brisket] {300}
+[Bill, Phill and Chill] {400}
+[Baller] {500}
+[eepiest eeper] {600}
+[<3] {700}
